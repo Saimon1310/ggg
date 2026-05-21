@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Пункт Б — квартиры посуточно</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Inter',sans-serif;
+      background:#0f1115;
+      color:#ffffff;
+      line-height:1.5;
+    }
+
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    img{
+      width:100%;
+      display:block;
+    }
+
+    .container{
+      width:100%;
+      max-width:1200px;
+      margin:0 auto;
+      padding:0 20px;
+    }
+
+    section{
+      padding:110px 0;
+    }
+
+    /* HEADER */
+
+    header{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      z-index:1000;
+      background:rgba(15,17,21,0.92);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(255,255,255,0.05);
+    }
+
+    .header-wrapper{
+      height:80px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:800;
+      letter-spacing:1px;
+    }
+
+    nav{
+      display:flex;
+      gap:28px;
+    }
+
+    nav a{
+      color:#d1d5db;
+      transition:0.3s;
+      font-size:15px;
+    }
+
+    nav a:hover{
+      color:#ffffff;
+    }
+
+    .header-btn{
+      padding:14px 22px;
+      border-radius:14px;
+      background:#3b82f6;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .header-btn:hover{
+      background:#2563eb;
+    }
+
+    /* HERO */
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=2070&auto=format&fit=crop') center/cover;
+      opacity:0.25;
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      max-width:760px;
+      padding-top:120px;
+    }
+
+    .hero-label{
+      display:inline-block;
+      padding:8px 16px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,0.08);
+      background:rgba(255,255,255,0.03);
+      color:#d1d5db;
+      font-size:14px;
+      margin-bottom:24px;
+    }
+
+    .hero h1{
+      font-size:68px;
+      line-height:1.05;
+      margin-bottom:24px;
+      font-weight:800;
+    }
+
+    .hero p{
+      font-size:18px;
+      color:#c7c7c7;
+      margin-bottom:40px;
+      max-width:620px;
+    }
+
+    .hero-buttons{
+      display:flex;
+      gap:16px;
+      flex-wrap:wrap;
+      margin-bottom:50px;
+    }
+
+    .btn{
+      padding:16px 26px;
+      border-radius:16px;
+      font-weight:600;
+      transition:0.3s;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .btn-primary{
+      background:#3b82f6;
+    }
+
+    .btn-primary:hover{
+      background:#2563eb;
+    }
+
+    .btn-secondary{
+      border:1px solid rgba(255,255,255,0.1);
+      background:rgba(255,255,255,0.04);
+    }
+
+    .btn-secondary:hover{
+      background:rgba(255,255,255,0.08);
+    }
+
+    .hero-features{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:18px;
+      max-width:520px;
+    }
+
+    .feature{
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.05);
+      border-radius:20px;
+      padding:20px;
+    }
+
+    .feature h4{
+      margin-bottom:8px;
+      font-size:17px;
+    }
+
+    .feature span{
+      color:#9ca3af;
+      font-size:14px;
+    }
+
+    /* SECTION TITLE */
+
+    .section-title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .section-title h2{
+      font-size:44px;
+      margin-bottom:14px;
+    }
+
+    .section-title p{
+      color:#9ca3af;
+      max-width:700px;
+      margin:0 auto;
+    }
+
+    /* APARTMENTS */
+
+    .apartments-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:28px;
+    }
+
+    .card{
+      background:#171a21;
+      border-radius:26px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.05);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-6px);
+    }
+
+    .card-image{
+      height:260px;
+      overflow:hidden;
+    }
+
+    .card-image img{
+      height:100%;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:24px;
+    }
+
+    .price{
+      font-size:30px;
+      font-weight:800;
+      margin-bottom:12px;
+    }
+
+    .card-content h3{
+      margin-bottom:12px;
+      font-size:24px;
+    }
+
+    .card-content p{
+      color:#9ca3af;
+      margin-bottom:24px;
+      font-size:15px;
+    }
+
+    .card-btn{
+      display:inline-block;
+      padding:14px 20px;
+      border-radius:14px;
+      background:#3b82f6;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .card-btn:hover{
+      background:#2563eb;
+    }
+
+    /* ADVANTAGES */
+
+    .advantages{
+      background:#12151b;
+    }
+
+    .advantages-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:24px;
+    }
+
+    .advantage{
+      background:#171a21;
+      border-radius:24px;
+      padding:30px;
+    }
+
+    .advantage-number{
+      font-size:44px;
+      font-weight:800;
+      color:#3b82f6;
+      margin-bottom:16px;
+    }
+
+    .advantage h3{
+      margin-bottom:12px;
+      font-size:22px;
+    }
+
+    .advantage p{
+      color:#9ca3af;
+      font-size:15px;
+    }
+
+    /* CONTACTS */
+
+    .contacts{
+      background:#0f1115;
+    }
+
+    .contacts-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:24px;
+    }
+
+    .contact-card{
+      background:#171a21;
+      border-radius:24px;
+      padding:30px;
+      border:1px solid rgba(255,255,255,0.05);
+      transition:0.3s;
+    }
+
+    .contact-card:hover{
+      transform:translateY(-5px);
+      border-color:#3b82f6;
+    }
+
+    .contact-card h3{
+      margin-bottom:12px;
+      font-size:22px;
+    }
+
+    .contact-card span{
+      color:#9ca3af;
+    }
+
+    /* CTA */
+
+    .cta{
+      text-align:center;
+    }
+
+    .cta-box{
+      background:linear-gradient(135deg,#2563eb,#1d4ed8);
+      border-radius:32px;
+      padding:70px 40px;
+    }
+
+    .cta h2{
+      font-size:48px;
+      margin-bottom:20px;
+    }
+
+    .cta p{
+      max-width:720px;
+      margin:0 auto 40px;
+      color:#dbeafe;
+    }
+
+    /* FOOTER */
+
+    footer{
+      border-top:1px solid rgba(255,255,255,0.05);
+      padding:40px 0;
+    }
+
+    .footer-wrapper{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-links{
+      display:flex;
+      gap:20px;
+      color:#9ca3af;
+    }
+
+    /* FLOATING BUTTONS */
+
+    .floating-buttons{
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      z-index:9999;
+    }
+
+    .floating-btn{
+      width:60px;
+      height:60px;
+      border-radius:50%;
+      background:#3b82f6;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#fff;
+      font-weight:700;
+      box-shadow:0 10px 30px rgba(59,130,246,0.35);
+      transition:0.3s;
+    }
+
+    .floating-btn:hover{
+      transform:scale(1.08);
+      background:#2563eb;
+    }
+/* GALLERY */
+
+.gallery{
+  position:relative;
+  overflow:hidden;
+  height:260px;
+  background:#111;
+}
+
+.gallery-track{
+  display:flex;
+  height:100%;
+  transition:transform .4s ease;
+}
+
+.gallery-slide{
+  min-width:100%;
+  height:260px;
+  object-fit:cover;
+}
+
+.gallery-btn{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:42px;
+  height:42px;
+  border:none;
+  border-radius:50%;
+  background:rgba(0,0,0,.55);
+  color:#fff;
+  cursor:pointer;
+  font-size:22px;
+  z-index:5;
+}
+
+.gallery-prev{
+  left:14px;
+}
+
+.gallery-next{
+  right:14px;
+}
+
+.gallery-dots{
+  position:absolute;
+  bottom:14px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  gap:8px;
+  z-index:5;
+}
+
+.gallery-dot{
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:rgba(255,255,255,.45);
+}
+
+.gallery-dot.active{
+  background:#fff;
+}
+    /* MOBILE */
+
+    @media(max-width:992px){
+
+      .hero h1{
+        font-size:52px;
+      }
+
+      .apartments-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+
+      .advantages-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+
+      .contacts-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+
+    }
+
+    @media(max-width:768px){
+
+      nav{
+        display:none;
+      }
+
+      .hero{
+        padding:120px 0 80px;
+      }
+
+      .hero h1{
+        font-size:40px;
+      }
+
+      .hero-features{
+        grid-template-columns:1fr;
+      }
+
+      .apartments-grid{
+        grid-template-columns:1fr;
+      }
+
+      .advantages-grid{
+        grid-template-columns:1fr;
+      }
+
+      .contacts-grid{
+        grid-template-columns:1fr;
+      }
+
+      .section-title h2{
+        font-size:34px;
+      }
+
+      .cta h2{
+        font-size:36px;
+      }
+
+      .header-btn{
+        padding:12px 18px;
+      }
+
+      .floating-btn{
+        width:54px;
+        height:54px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="container">
+
+      <div class="header-wrapper">
+
+        <div class="logo">Пункт Б</div>
+
+        <nav>
+          <a href="#apartments">Квартиры</a>
+          <a href="#advantages">Преимущества</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="container">
+
+      <div class="hero-content">
+
+        <div class="hero-label">
+          Посуточная аренда квартир 24/7
+        </div>
+
+        <h1>
+          Квартиры в любом районе города — быстрое заселение в любое время
+        </h1>
+
+        <p>
+          Подберём квартиру под ваш бюджет за 15 минут.
+          Работаем круглосуточно. Реальные фото, удобное бронирование и поддержка 24/7.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="https://wa.me/79244798877?text=Здравствуйте!%20Хочу%20подобрать%20квартиру"
+             class="btn btn-primary"
+             target="_blank">
+             Подобрать квартиру
+          </a>
+
+          <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
+             class="btn btn-secondary"
+             target="_blank">
+             Написать в MAX
+          </a>
+
+          <a href="https://t.me/rent749"
+             class="btn btn-secondary"
+             target="_blank">
+             Telegram
+          </a>
+
+        </div>
+
+        <div class="hero-features">
+
+          <div class="feature">
+            <h4>Заселение 24/7</h4>
+            <span>Без ожидания и очередей</span>
+          </div>
+
+          <div class="feature">
+            <h4>Любой район</h4>
+            <span>Подбор по вашим критериям</span>
+          </div>
+
+          <div class="feature">
+            <h4>Реальные фото</h4>
+            <span>Без неприятных сюрпризов</span>
+          </div>
+
+          <div class="feature">
+            <h4>Быстрое бронирование</h4>
+            <span>WhatsApp / MAX / Telegram</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- APARTMENTS -->
+
+  <section id="apartments">
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>Популярные варианты</h2>
+
+        <p>
+          Подбираем квартиры под любой бюджет —
+          от уютных студий до премиальных апартаментов.
+        </p>
+
+      </div>
+
+      <div class="apartments-grid">
+
+        <!-- CARD 1 -->
+
+<div class="card">
+
+  <div class="gallery">
+
+  <div class="gallery-track">
+
+    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/1020x690/69d8993be920e.jpg">
+
+    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/1000x1340/69d8993a02895.jpg">
+
+    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/500x670/69d8993d99c92.jpg">
+
+  </div>
+
+  <button class="gallery-btn gallery-prev">‹</button>
+
+  <button class="gallery-btn gallery-next">›</button>
+
+  <div class="gallery-dots">
+
+    <div class="gallery-dot active"></div>
+
+    <div class="gallery-dot"></div>
+
+    <div class="gallery-dot"></div>
+
+  </div>
+
+</div>
+
+  <div class="card-content">
+
+    <div class="price">от 3 000 ₽</div>
+
+    <h3>Студия в самом центре</h3>
+
+    <p>
+      Район «Сувениры»<br><br>
+      4 гостя · Wi-Fi · Smart TV · Кухня<br><br>
+    </p>
+
+    <div style="margin-top:20px;">
+
+  <iframe
+  src="https://calendar.google.com/calendar/embed?src=4q7gdacqnf8trd5da9lv83hlg00jatvc%40import.calendar.google.com&ctz=Asia%2FIrkutsk&mode=MONTH&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0"
+  style="
+    border:0;
+    width:100%;
+    height:340px;
+    border-radius:18px;
+    background:#fff;
+  "
+  frameborder="0"
+  scrolling="no">
+</iframe>
+
+</div>
+
+  </div>
+
+</div>
+
+        <!-- CARD 2 -->
+
+        <div class="card">
+
+          <div class="gallery">
+
+  <div class="gallery-track">
+
+    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/1020x690/696f1e9a75122.jpg">
+
+    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/760x1020/69a7fb0f46498.jpg">
+
+    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/760x1020/684d638fe1da9.jpg">
+
+  </div>
+
+  <button class="gallery-btn gallery-prev">‹</button>
+
+  <button class="gallery-btn gallery-next">›</button>
+
+  <div class="gallery-dots">
+
+    <div class="gallery-dot active"></div>
+
+    <div class="gallery-dot"></div>
+
+    <div class="gallery-dot"></div>
+
+  </div>
+
+</div>
+
+          <div class="card-content">
+
+            <div class="price">от 3 300 ₽</div>
+
+            <h3>Современная студия</h3>
+
+            <p>
+              Район аэропорта ✈️<br><br>
+              4 гостя · Wi-Fi · Smart TV · Ванна для релаксации
+            </p>
+
+            <div style="margin-top:20px;">
+
+
+  <iframe
+ src="https://calendar.google.com/calendar/embed?src=uvu0mqvdg0pblounmoa9br5sv12nakf4%40import.calendar.google.com&ctz=Asia%2FIrkutsk&mode=MONTH&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0"
+  style="
+    border:0;
+    width:100%;
+    height:340px;
+    border-radius:18px;
+    background:#fff;
+  "
+  frameborder="0"
+  scrolling="no">
+</iframe>
+
+</div>
+
+          </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="card">
+
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=2070&auto=format&fit=crop" alt="">
+          </div>
+
+          <div class="card-content">
+
+            <div class="price">от 5 900 ₽</div>
+
+            <h3>Премиум апартаменты</h3>
+
+            <p>
+              4 гостя · Панорамный вид · Паркинг · Центр<br><br><br>
+            </p>
+
+            <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
+               class="card-btn"
+               target="_blank">
+               Забронировать
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ADVANTAGES -->
+
+  <section class="advantages" id="advantages">
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>Почему выбирают «Пункт Б»</h2>
+
+        <p>
+          Быстрый подбор квартир, круглосуточная поддержка
+          и большая база вариантов по всему городу.
+        </p>
+
+      </div>
+
+      <div class="advantages-grid">
+
+        <div class="advantage">
+          <div class="advantage-number">24/7</div>
+          <h3>Круглосуточная работа</h3>
+          <p>Заселяем в любое время дня и ночи.</p>
+        </div>
+
+        <div class="advantage">
+          <div class="advantage-number">15</div>
+          <h3>Минут на подбор</h3>
+          <p>Быстро отправляем подходящие варианты.</p>
+        </div>
+
+        <div class="advantage">
+          <div class="advantage-number">100+</div>
+          <h3>Вариантов жилья</h3>
+          <p>Квартиры по всему городу через партнёрскую сеть.</p>
+        </div>
+
+        <div class="advantage">
+          <div class="advantage-number">5★</div>
+          <h3>Высокий сервис более 99+ отзывов гостей</h3>
+          <p>Честные фото и поддержка клиентов 24/7.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACTS -->
+
+  <section class="contacts" id="contacts">
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>Контакты</h2>
+
+        <p>
+          Свяжитесь с нами любым удобным способом —
+          отвечаем круглосуточно.
+        </p>
+
+      </div>
+
+      <div class="contacts-grid">
+
+        <a href="tel:+79244798877" class="contact-card">
+
+          <h3>Телефон</h3>
+
+          <span>8 (924) 479-88-77</span>
+
+        </a>
+
+        <a href="https://wa.me/79244798877"
+           target="_blank"
+           class="contact-card">
+
+          <h3>WhatsApp</h3>
+
+          <span>Написать в WhatsApp</span>
+
+        </a>
+
+        <a href="https://t.me/rent749"
+           target="_blank"
+           class="contact-card">
+
+          <h3>Telegram</h3>
+
+          <span>@rent749</span>
+
+        </a>
+
+        <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
+           target="_blank"
+           class="contact-card">
+
+          <h3>MAX</h3>
+
+          <span>Написать в MAX</span>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+
+  <section class="cta">
+
+    <div class="container">
+
+      <div class="cta-box">
+
+        <h2>Подберём квартиру за 15 минут</h2>
+
+        <p>
+          Напишите нам в WhatsApp, MAX или Telegram —
+          отправим доступные варианты под ваш бюджет и район.
+        </p>
+
+        <div class="hero-buttons" style="justify-content:center; margin-bottom:0;">
+
+          <a href="https://wa.me/79244798877?text=Здравствуйте!%20Нужна%20квартира%20посуточно"
+             class="btn btn-primary"
+             target="_blank">
+             Подобрать квартиру
+          </a>
+
+          <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
+             class="btn btn-secondary"
+             target="_blank">
+             Написать в MAX
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <div class="container">
+
+      <div class="footer-wrapper">
+
+        <div class="logo">Пункт Б</div>
+
+        <div class="footer-links">
+
+          <a href="tel:+79244798877">
+            8 (924) 479-88-77
+          </a>
+
+          <a href="https://t.me/rent749" target="_blank">
+            Telegram
+          </a>
+
+          <a href="https://wa.me/79244798877" target="_blank">
+            WhatsApp
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+
+  <div class="floating-buttons">
+
+    <a href="https://wa.me/79244798877"
+       target="_blank"
+       class="floating-btn">
+       WA
+    </a>
+
+    <a href="https://t.me/rent749"
+       target="_blank"
+       class="floating-btn">
+       TG
+    </a>
+
+    <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
+       target="_blank"
+       class="floating-btn">
+       MAX
+    </a>
+
+  </div>
+<script>
+
+document.querySelectorAll('.gallery').forEach(gallery=>{
+
+  const track = gallery.querySelector('.gallery-track');
+
+  const slides = gallery.querySelectorAll('.gallery-slide');
+
+  const dots = gallery.querySelectorAll('.gallery-dot');
+
+  let index = 0;
+
+  function update(){
+
+    track.style.transform = `translateX(-${index * 100}%)`;
+
+    dots.forEach(dot=>dot.classList.remove('active'));
+
+    dots[index].classList.add('active');
+
+  }
+
+  gallery.querySelector('.gallery-next').onclick = ()=>{
+
+    index = (index + 1) % slides.length;
+
+    update();
+
+  };
+
+  gallery.querySelector('.gallery-prev').onclick = ()=>{
+
+    index = (index - 1 + slides.length) % slides.length;
+
+    update();
+
+  };
+
+});
+
+</script>
+</body>
+</html>
