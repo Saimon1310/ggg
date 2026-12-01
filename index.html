@@ -1,17 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Пункт Б — квартиры посуточно</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Пункт Б — квартиры посуточно</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
 
     *{
       margin:0;
@@ -574,491 +571,344 @@
     }
 
   </style>
-</head>
-
+<style>
+.booking-open{border:0;cursor:pointer;margin-top:14px;font:inherit;color:white;width:100%;text-align:center}
+.booking-backdrop[hidden]{display:none!important}
+.booking-backdrop{position:fixed;inset:0;z-index:11000;background:rgba(0,0,0,.78);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}
+.booking-dialog{background:#171a21;color:#fff;border:1px solid #3e4653;border-radius:22px;width:100%;max-width:530px;max-height:95vh;overflow:auto;padding:25px;position:relative;box-shadow:0 20px 90px #0009}
+.booking-dialog h2{font-size:26px;margin-bottom:6px}.booking-dialog p{color:#cbd5e1;margin-bottom:18px}
+.booking-close{position:absolute;right:14px;top:11px;background:transparent;color:#fff;border:0;font-size:30px;cursor:pointer}
+.booking-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.booking-field{display:flex;flex-direction:column;gap:6px;min-width:0}.booking-field.full{grid-column:1/-1}
+.booking-field label{font-size:13px;color:#e5e7eb}.booking-field input,.booking-field select,.booking-field textarea{font:inherit;width:100%;border-radius:10px;border:1px solid #586070;background:#0f1115;color:#fff;padding:12px;min-width:0;color-scheme:dark}
+.booking-check{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:#cbd5e1;grid-column:1/-1}.booking-check input{margin-top:4px;flex-shrink:0}.booking-check a{color:#93c5fd;text-decoration:underline}
+.booking-submit{grid-column:1/-1;border:0;border-radius:12px;color:white;padding:14px;background:#2563eb;font:inherit;font-weight:700;cursor:pointer}.booking-submit:disabled{opacity:.55;cursor:wait}
+.booking-status{grid-column:1/-1;font-size:14px;min-height:20px}.booking-honeypot{position:absolute!important;left:-10000px!important;opacity:0;pointer-events:none}
+@media(max-width:520px){.booking-dialog{padding:20px}.booking-form{grid-template-columns:1fr}.booking-field{grid-column:1/-1}}
+</style></head>
 <body>
-
-  <!-- HEADER -->
-
-  <header>
-
-    <div class="container">
-
-      <div class="header-wrapper">
-
-        <div class="logo">Пункт Б</div>
-
-        <nav>
-          <a href="#apartments">Квартиры</a>
-          <a href="#advantages">Преимущества</a>
-          <a href="#contacts">Контакты</a>
-        </nav>
-
-      </div>
-
-    </div>
-
-  </header>
-
-  <!-- HERO -->
-
-  <section class="hero">
-
-    <div class="container">
-
-      <div class="hero-content">
-
-        <div class="hero-label">
+<!-- HEADER -->
+<header>
+<div class="container">
+<div class="header-wrapper">
+<div class="logo">Пункт Б</div>
+<nav>
+<a href="#apartments">Квартиры</a>
+<a href="#advantages">Преимущества</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</div>
+</div>
+</header>
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<div class="hero-content">
+<div class="hero-label">
           Посуточная аренда квартир 24/7
         </div>
-
-        <h1>
+<h1>
           Квартиры в любом районе города — быстрое заселение в любое время
         </h1>
-
-        <p>
+<p>
           Подберём квартиру под ваш бюджет за 15 минут.
           Работаем круглосуточно. Реальные фото, удобное бронирование и поддержка 24/7.
         </p>
-
-        <div class="hero-buttons">
-
-          <a href="https://wa.me/79244798877?text=Здравствуйте!%20Хочу%20подобрать%20квартиру"
-             class="btn btn-primary"
-             target="_blank">
+<div class="hero-buttons">
+<a class="btn btn-primary" href="https://wa.me/79244798877?text=Здравствуйте!%20Хочу%20подобрать%20квартиру" target="_blank">
              Подобрать квартиру
           </a>
-
-          <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
-             class="btn btn-secondary"
-             target="_blank">
+<a class="btn btn-secondary" href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U" target="_blank">
              Написать в MAX
           </a>
-
-          <a href="https://t.me/rent749"
-             class="btn btn-secondary"
-             target="_blank">
+<a class="btn btn-secondary" href="https://t.me/rent749" target="_blank">
              Telegram
           </a>
-
-        </div>
-
-        <div class="hero-features">
-
-          <div class="feature">
-            <h4>Заселение 24/7</h4>
-            <span>Без ожидания и очередей</span>
-          </div>
-
-          <div class="feature">
-            <h4>Любой район</h4>
-            <span>Подбор по вашим критериям</span>
-          </div>
-
-          <div class="feature">
-            <h4>Реальные фото</h4>
-            <span>Без неприятных сюрпризов</span>
-          </div>
-
-          <div class="feature">
-            <h4>Быстрое бронирование</h4>
-            <span>WhatsApp / MAX / Telegram</span>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- APARTMENTS -->
-
-  <section id="apartments">
-
-    <div class="container">
-
-      <div class="section-title">
-
-        <h2>Популярные варианты</h2>
-
-        <p>
+</div>
+<div class="hero-features">
+<div class="feature">
+<h4>Заселение 24/7</h4>
+<span>Без ожидания и очередей</span>
+</div>
+<div class="feature">
+<h4>Любой район</h4>
+<span>Подбор по вашим критериям</span>
+</div>
+<div class="feature">
+<h4>Реальные фото</h4>
+<span>Без неприятных сюрпризов</span>
+</div>
+<div class="feature">
+<h4>Быстрое бронирование</h4>
+<span>WhatsApp / MAX / Telegram</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- APARTMENTS -->
+<section id="apartments">
+<div class="container">
+<div class="section-title">
+<h2>Популярные варианты</h2>
+<p>
           Подбираем квартиры под любой бюджет —
           от уютных студий до премиальных апартаментов.
         </p>
-
-      </div>
-
-      <div class="apartments-grid">
-
-        <!-- CARD 1 -->
-
-<div class="card">
-
-  <div class="gallery">
-
-  <div class="gallery-track">
-
-    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/1020x690/69d8993be920e.jpg">
-
-    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/1000x1340/69d8993a02895.jpg">
-
-    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/500x670/69d8993d99c92.jpg">
-
-  </div>
-
-  <button class="gallery-btn gallery-prev">‹</button>
-
-  <button class="gallery-btn gallery-next">›</button>
-
-  <div class="gallery-dots">
-
-    <div class="gallery-dot active"></div>
-
-    <div class="gallery-dot"></div>
-
-    <div class="gallery-dot"></div>
-
-  </div>
-
 </div>
-
-  <div class="card-content">
-
-    <div class="price">от 3 000 ₽</div>
-
-    <h3>Студия в самом центре</h3>
-
-    <p>
-      Район «Сувениры»<br><br>
-      4 гостя · Wi-Fi · Smart TV · Кухня<br><br>
-    </p>
-
-    <div style="margin-top:20px;">
-
-  <iframe
-  src="https://calendar.google.com/calendar/embed?src=4q7gdacqnf8trd5da9lv83hlg00jatvc%40import.calendar.google.com&ctz=Asia%2FIrkutsk&mode=MONTH&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0"
-  style="
+<div class="apartments-grid">
+<!-- CARD 1 -->
+<div class="card">
+<div class="gallery">
+<div class="gallery-track">
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/1020x690/69d8993be920e.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/1000x1340/69d8993a02895.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/500x670/69d8993d99c92.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/1020x1360/6a648a6839ada.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/520x700/6a648a68afdd0.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/520x700/6a648a6929345.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/760x1020/69d8993cdd64b.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/140/760x1020/69d8993c75e9e.jpg"/>
+</div>
+<button class="gallery-btn gallery-prev">‹</button>
+<button class="gallery-btn gallery-next">›</button>
+<div class="gallery-dots">
+<div class="gallery-dot active"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+</div>
+</div>
+<div class="card-content">
+<div class="price">от 3 399 ₽</div>
+<h3>Студия в самом центре</h3>
+<p>
+      Район «Сувениры»<br/><br/>
+      4 гостя · Wi-Fi · Smart TV · Кухня<br/><br/>
+</p>
+<div style="margin-top:20px;">
+<iframe frameborder="0" scrolling="no" src="https://calendar.google.com/calendar/embed?src=fj4g9p2phh756nte06vn2m7vnm9vvhh2%40import.calendar.google.com&amp;ctz=Asia%2FIrkutsk&amp;mode=MONTH&amp;showTitle=0&amp;showPrint=0&amp;showTabs=0&amp;showCalendars=0&amp;showTz=0" style="
     border:0;
     width:100%;
     height:340px;
     border-radius:18px;
     background:#fff;
-  "
-  frameborder="0"
-  scrolling="no">
+  ">
 </iframe>
-
 </div>
-
-  </div>
-
+<button aria-haspopup="dialog" class="card-btn booking-open" data-apartment="1" type="button">Оставить заявку на бронь</button></div>
 </div>
-
-        <!-- CARD 2 -->
-
-        <div class="card">
-
-          <div class="gallery">
-
-  <div class="gallery-track">
-
-    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/1020x690/696f1e9a75122.jpg">
-
-    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/760x1020/69a7fb0f46498.jpg">
-
-    <img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/760x1020/684d638fe1da9.jpg">
-
-  </div>
-
-  <button class="gallery-btn gallery-prev">‹</button>
-
-  <button class="gallery-btn gallery-next">›</button>
-
-  <div class="gallery-dots">
-
-    <div class="gallery-dot active"></div>
-
-    <div class="gallery-dot"></div>
-
-    <div class="gallery-dot"></div>
-
-  </div>
-
+<!-- CARD 2 -->
+<div class="card">
+<div class="gallery">
+<div class="gallery-track">
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/1020x690/696f1e9a75122.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/760x1020/69a7fb0f46498.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/760x1020/684d638fe1da9.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/760x1020/684d639058a8d.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/520x700/696f1e9b30aeb.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/520x700/68f4ace349917.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/1020x1360/68f4ace409cd8.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/520x700/69a7fb0eb3faa.jpg"/>
+<img class="gallery-slide" src="https://static.sutochno.ru/doc/files/objects/2/79/500/760x1020/69a7fb0e2143d.jpg"/>
 </div>
-
-          <div class="card-content">
-
-            <div class="price">от 3 300 ₽</div>
-
-            <h3>Современная студия</h3>
-
-            <p>
-              Район аэропорта ✈️<br><br>
+<button class="gallery-btn gallery-prev">‹</button>
+<button class="gallery-btn gallery-next">›</button>
+<div class="gallery-dots">
+<div class="gallery-dot active"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+</div>
+</div>
+<div class="card-content">
+<div class="price">от 3 599 ₽</div>
+<h3>Современная студия</h3>
+<p>
+              Район аэропорта ✈️<br/><br/>
               4 гостя · Wi-Fi · Smart TV · Ванна для релаксации
             </p>
-
-            <div style="margin-top:20px;">
-
-
-  <iframe
- src="https://calendar.google.com/calendar/embed?src=uvu0mqvdg0pblounmoa9br5sv12nakf4%40import.calendar.google.com&ctz=Asia%2FIrkutsk&mode=MONTH&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0"
-  style="
+<div style="margin-top:20px;">
+<iframe frameborder="0" scrolling="no" src="https://calendar.google.com/calendar/embed?src=itch1aadobnoarr0p9sfgof8a6jrrc3o%40import.calendar.google.com&amp;ctz=Asia%2FIrkutsk&amp;mode=MONTH&amp;showTitle=0&amp;showPrint=0&amp;showTabs=0&amp;showCalendars=0&amp;showTz=0" style="
     border:0;
     width:100%;
     height:340px;
     border-radius:18px;
     background:#fff;
-  "
-  frameborder="0"
-  scrolling="no">
+  ">
 </iframe>
-
 </div>
-
-          </div>
-
-        </div>
-
-        <!-- CARD 3 -->
-
-        <div class="card">
-
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=2070&auto=format&fit=crop" alt="">
-          </div>
-
-          <div class="card-content">
-
-            <div class="price">от 5 900 ₽</div>
-
-            <h3>Премиум апартаменты</h3>
-
-            <p>
-              4 гостя · Панорамный вид · Паркинг · Центр<br><br><br>
-            </p>
-
-            <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
-               class="card-btn"
-               target="_blank">
-               Забронировать
-            </a>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- ADVANTAGES -->
-
-  <section class="advantages" id="advantages">
-
-    <div class="container">
-
-      <div class="section-title">
-
-        <h2>Почему выбирают «Пункт Б»</h2>
-
-        <p>
+<button aria-haspopup="dialog" class="card-btn booking-open" data-apartment="2" type="button">Оставить заявку на бронь</button></div>
+</div>
+<!-- CARD 3 -->
+<div class="card">
+<div class="gallery">
+<div class="gallery-track">
+<img alt="Апартаменты в новостройке — фото 1" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/1020x690/6abf3e63e133d.jpg"/>
+<img alt="Апартаменты в новостройке — фото 2" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/1500x1130/6abf3e7fc5889.jpg"/>
+<img alt="Апартаменты в новостройке — фото 3" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/1000x1340/6abf3fdb7c097.jpg"/>
+<img alt="Апартаменты в новостройке — фото 4" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/760x1020/6abf3e61f2761.jpg"/><img alt="Апартаменты в новостройке — фото 5" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/1520x2030/6a58db0a5f369.jpg"/><img alt="Апартаменты в новостройке — фото 6" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/520x700/6abf3e5e2b911.png"/><img alt="Апартаменты в новостройке — фото 7" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/520x700/6a58db0c175f7.jpg"/><img alt="Апартаменты в новостройке — фото 8" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/760x580/6abf3e4b2ad05.jpg"/><img alt="Апартаменты в новостройке — фото 9" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/1520x1150/6abf3e681895e.jpg"/><img alt="Апартаменты в новостройке — фото 10" class="gallery-slide" loading="lazy" src="https://static.sutochno.ru/doc/files/objects/2/358/43/1020x1360/6a58db09147c8.jpg"/></div>
+<button aria-label="Предыдущее фото" class="gallery-btn gallery-prev">‹</button>
+<button aria-label="Следующее фото" class="gallery-btn gallery-next">›</button>
+<div class="gallery-dots">
+<div class="gallery-dot active"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div>
+<div class="gallery-dot"></div><div class="gallery-dot"></div><div class="gallery-dot"></div><div class="gallery-dot"></div><div class="gallery-dot"></div><div class="gallery-dot"></div><div class="gallery-dot"></div></div>
+</div>
+<div class="card-content">
+<div class="price">от 3 500 ₽</div>
+<h3>Апартаменты в новостройке</h3>
+<p>4 гостя · Панорамный вид · Паркинг · Центр</p>
+<button aria-haspopup="dialog" class="card-btn booking-open" data-apartment="3" type="button">Оставить заявку на бронь</button></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ADVANTAGES -->
+<section class="advantages" id="advantages">
+<div class="container">
+<div class="section-title">
+<h2>Почему выбирают «Пункт Б»</h2>
+<p>
           Быстрый подбор квартир, круглосуточная поддержка
           и большая база вариантов по всему городу.
         </p>
-
-      </div>
-
-      <div class="advantages-grid">
-
-        <div class="advantage">
-          <div class="advantage-number">24/7</div>
-          <h3>Круглосуточная работа</h3>
-          <p>Заселяем в любое время дня и ночи.</p>
-        </div>
-
-        <div class="advantage">
-          <div class="advantage-number">15</div>
-          <h3>Минут на подбор</h3>
-          <p>Быстро отправляем подходящие варианты.</p>
-        </div>
-
-        <div class="advantage">
-          <div class="advantage-number">100+</div>
-          <h3>Вариантов жилья</h3>
-          <p>Квартиры по всему городу через партнёрскую сеть.</p>
-        </div>
-
-        <div class="advantage">
-          <div class="advantage-number">5★</div>
-          <h3>Высокий сервис более 99+ отзывов гостей</h3>
-          <p>Честные фото и поддержка клиентов 24/7.</p>
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- CONTACTS -->
-
-  <section class="contacts" id="contacts">
-
-    <div class="container">
-
-      <div class="section-title">
-
-        <h2>Контакты</h2>
-
-        <p>
+</div>
+<div class="advantages-grid">
+<div class="advantage">
+<div class="advantage-number">24/7</div>
+<h3>Круглосуточная работа</h3>
+<p>Заселяем в любое время дня и ночи.</p>
+</div>
+<div class="advantage">
+<div class="advantage-number">15</div>
+<h3>Минут на подбор</h3>
+<p>Быстро отправляем подходящие варианты.</p>
+</div>
+<div class="advantage">
+<div class="advantage-number">100+</div>
+<h3>Вариантов жилья</h3>
+<p>Квартиры по всему городу через партнёрскую сеть.</p>
+</div>
+<div class="advantage">
+<div class="advantage-number">5★</div>
+<h3>Высокий сервис более 99+ отзывов гостей</h3>
+<p>Честные фото и поддержка клиентов 24/7.</p>
+</div>
+<div class="advantage">
+<div class="advantage-number">$</div>
+<h3>Отчетная документация по запросу</h3>
+<p>Документы от ИП. Предоставляем по запросу для бухгалтерии.</p>
+</div>
+<div class="advantage">
+<div class="advantage-number">🛒</div>
+<h3>Выгодное проживание.</h3>
+<p>Снижаем цену при длительном бронировании.</p>
+</div>
+<div class="advantage">
+<div class="advantage-number">%</div>
+<h3>Программа лояльности.</h3>
+<p> Особые условия и скидки для постоянных гостей.</p>
+</div>
+<div class="advantage">
+<div class="advantage-number">💼</div>
+<h3>Для командированных.</h3>
+<p>Специальные тарифы и полный пакет документов.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACTS -->
+<section class="contacts" id="contacts">
+<div class="container">
+<div class="section-title">
+<h2>Контакты</h2>
+<p>
           Свяжитесь с нами любым удобным способом —
           отвечаем круглосуточно.
         </p>
-
-      </div>
-
-      <div class="contacts-grid">
-
-        <a href="tel:+79244798877" class="contact-card">
-
-          <h3>Телефон</h3>
-
-          <span>8 (924) 479-88-77</span>
-
-        </a>
-
-        <a href="https://wa.me/79244798877"
-           target="_blank"
-           class="contact-card">
-
-          <h3>WhatsApp</h3>
-
-          <span>Написать в WhatsApp</span>
-
-        </a>
-
-        <a href="https://t.me/rent749"
-           target="_blank"
-           class="contact-card">
-
-          <h3>Telegram</h3>
-
-          <span>@rent749</span>
-
-        </a>
-
-        <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
-           target="_blank"
-           class="contact-card">
-
-          <h3>MAX</h3>
-
-          <span>Написать в MAX</span>
-
-        </a>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- CTA -->
-
-  <section class="cta">
-
-    <div class="container">
-
-      <div class="cta-box">
-
-        <h2>Подберём квартиру за 15 минут</h2>
-
-        <p>
+</div>
+<div class="contacts-grid">
+<a class="contact-card" href="tel:+79244798877">
+<h3>Телефон</h3>
+<span>8 (924) 479-88-77</span>
+</a>
+<a class="contact-card" href="https://wa.me/79244798877" target="_blank">
+<h3>WhatsApp</h3>
+<span>Написать в WhatsApp</span>
+</a>
+<a class="contact-card" href="https://t.me/rent749" target="_blank">
+<h3>Telegram</h3>
+<span>@rent749</span>
+</a>
+<a class="contact-card" href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U" target="_blank">
+<h3>MAX</h3>
+<span>Написать в MAX</span>
+</a>
+</div>
+</div>
+</section>
+<!-- CTA -->
+<section class="cta">
+<div class="container">
+<div class="cta-box">
+<h2>Подберём квартиру за 15 минут</h2>
+<p>
           Напишите нам в WhatsApp, MAX или Telegram —
           отправим доступные варианты под ваш бюджет и район.
         </p>
-
-        <div class="hero-buttons" style="justify-content:center; margin-bottom:0;">
-
-          <a href="https://wa.me/79244798877?text=Здравствуйте!%20Нужна%20квартира%20посуточно"
-             class="btn btn-primary"
-             target="_blank">
+<div class="hero-buttons" style="justify-content:center; margin-bottom:0;">
+<a class="btn btn-primary" href="https://wa.me/79244798877?text=Здравствуйте!%20Нужна%20квартира%20посуточно" target="_blank">
              Подобрать квартиру
           </a>
-
-          <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
-             class="btn btn-secondary"
-             target="_blank">
+<a class="btn btn-secondary" href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U" target="_blank">
              Написать в MAX
           </a>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- FOOTER -->
-
-  <footer>
-
-    <div class="container">
-
-      <div class="footer-wrapper">
-
-        <div class="logo">Пункт Б</div>
-
-        <div class="footer-links">
-
-          <a href="tel:+79244798877">
+</div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer>
+<div class="container">
+<div class="footer-wrapper">
+<div class="logo">Пункт Б</div>
+<div class="footer-links">
+<a href="tel:+79244798877">
             8 (924) 479-88-77
           </a>
-
-          <a href="https://t.me/rent749" target="_blank">
+<a href="https://t.me/rent749" target="_blank">
             Telegram
           </a>
-
-          <a href="https://wa.me/79244798877" target="_blank">
+<a href="https://wa.me/79244798877" target="_blank">
             WhatsApp
           </a>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </footer>
-
-  <!-- FLOATING BUTTONS -->
-
-  <div class="floating-buttons">
-
-    <a href="https://wa.me/79244798877"
-       target="_blank"
-       class="floating-btn">
+</div>
+</div>
+</div>
+</footer>
+<!-- FLOATING BUTTONS -->
+<div class="floating-buttons">
+<a class="floating-btn" href="https://wa.me/79244798877" target="_blank">
        WA
     </a>
-
-    <a href="https://t.me/rent749"
-       target="_blank"
-       class="floating-btn">
+<a class="floating-btn" href="https://t.me/rent749" target="_blank">
        TG
     </a>
-
-    <a href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U"
-       target="_blank"
-       class="floating-btn">
+<a class="floating-btn" href="https://max.ru/u/f9LHodD0cOJO41Px4flCeXDcYxj29vnb-Ortjx1ptAh4l8V8_JEbn0L7Y9U" target="_blank">
        MAX
     </a>
-
-  </div>
+</div>
 <script>
 
 document.querySelectorAll('.gallery').forEach(gallery=>{
@@ -1100,5 +950,69 @@ document.querySelectorAll('.gallery').forEach(gallery=>{
 });
 
 </script>
-</body>
+<div class="booking-backdrop" hidden="" id="booking-backdrop">
+<section aria-labelledby="booking-title" aria-modal="true" class="booking-dialog" role="dialog" tabindex="-1">
+<button aria-label="Закрыть" class="booking-close" id="booking-close" type="button">×</button>
+<h2 id="booking-title">Заявка на бронирование</h2>
+<p id="booking-property">Выберите даты — мы перезвоним и уточним наличие.</p>
+<form class="booking-form" id="booking-form">
+<input id="booking-apartment-id" name="apartmentId" type="hidden"/>
+<div class="booking-field"><label for="booking-checkin">Дата заезда *</label><input id="booking-checkin" name="checkin" required="" type="date"/></div>
+<div class="booking-field"><label for="booking-checkout">Дата выезда *</label><input id="booking-checkout" name="checkout" required="" type="date"/></div>
+<div class="booking-field"><label for="booking-guests">Количество гостей *</label><select id="booking-guests" name="guests" required=""><option value="1">1</option><option selected="" value="2">2</option><option value="3">3</option><option value="4">4</option></select></div>
+<div class="booking-field"><label for="booking-phone">Телефон *</label><input autocomplete="tel" id="booking-phone" maxlength="30" name="phone" placeholder="+7 999 123-45-67" required="" type="tel"/></div>
+<div class="booking-field full"><label for="booking-name">Ваше имя *</label><input autocomplete="name" id="booking-name" maxlength="80" name="name" required="" type="text"/></div>
+<div class="booking-field full"><label for="booking-note">Комментарий (необязательно)</label><textarea id="booking-note" maxlength="500" name="note" placeholder="Например, время прибытия" rows="2"></textarea></div>
+<div aria-hidden="true" class="booking-honeypot"><label>Не заполняйте это поле <input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
+<label class="booking-check"><input name="consent" required="" type="checkbox"/><span>Согласен(на) на обработку персональных данных для рассмотрения заявки и обратной связи. <a href="privacy.html" rel="noopener" target="_blank">Политика обработки персональных данных</a> *</span></label>
+<button class="booking-submit" id="booking-submit" type="submit">Отправить заявку</button>
+<div aria-live="polite" class="booking-status" id="booking-status" role="status"></div>
+</form></section></div><script>
+// Серверный обработчик заявок на этом же домене Vercel.
+const BOOKING_API_URL = '/api/booking';
+(() => {
+  const apartments = {
+    '1': {title:'Студия в самом центре',maxGuests:4},
+    '2': {title:'Современная студия (район аэропорта)',maxGuests:4},
+    '3': {title:'Апартаменты в новостройке',maxGuests:4}
+  };
+  const backdrop=document.getElementById('booking-backdrop');
+  const dialog=backdrop.querySelector('.booking-dialog');
+  const form=document.getElementById('booking-form');
+  const status=document.getElementById('booking-status');
+  const submit=document.getElementById('booking-submit');
+  const checkin=document.getElementById('booking-checkin');
+  const checkout=document.getElementById('booking-checkout');
+  let previousFocus;
+  const today=()=>{const d=new Date(); return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+  const close=()=>{backdrop.hidden=true;document.body.style.overflow='';previousFocus?.focus()};
+  document.querySelectorAll('.booking-open').forEach(button=>button.addEventListener('click',()=>{
+    previousFocus=document.activeElement;
+    form.querySelectorAll('input,select,textarea').forEach(el=>el.disabled=false);form.reset();status.textContent='';submit.disabled=false;
+    const id=button.dataset.apartment;
+    document.getElementById('booking-apartment-id').value=id;
+    document.getElementById('booking-property').textContent=apartments[id].title+' — оставьте заявку, и мы перезвоним.';
+    checkin.min=today(); checkout.min=today();
+    backdrop.hidden=false;document.body.style.overflow='hidden';dialog.focus();
+  }));
+  document.getElementById('booking-close').addEventListener('click',close);
+  backdrop.addEventListener('click',e=>{if(e.target===backdrop)close()});
+  document.addEventListener('keydown',e=>{if(backdrop.hidden)return;if(e.key==='Escape')close(); if(e.key==='Tab'){const focusable=[...dialog.querySelectorAll('button:not(:disabled),input:not(:disabled),select:not(:disabled),textarea:not(:disabled),a[href]')].filter(el=>el.offsetParent!==null); const first=focusable[0],last=focusable[focusable.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
+  checkin.addEventListener('change',()=>{checkout.min=checkin.value||today(); if(checkout.value && checkout.value<=checkin.value) checkout.value=''});
+  form.addEventListener('submit',async event=>{
+    event.preventDefault();status.textContent='';
+    const data=Object.fromEntries(new FormData(form).entries());
+    if(!data.consent){status.textContent='Необходимо согласие на обработку данных.';return}
+    if(data.checkin<today() || data.checkout<=data.checkin){status.textContent='Проверьте даты заезда и выезда.';return}
+    submit.disabled=true;status.textContent='Отправляем заявку…';
+    try{
+      const response=await fetch(BOOKING_API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+      const result=await response.json().catch(()=>({}));
+      if(!response.ok)throw new Error(result.message||'Ошибка отправки. Позвоните нам по телефону на сайте.');
+      status.textContent='Заявка отправлена! Мы свяжемся с вами. Бронирование пока не подтверждено.';
+      form.querySelectorAll('input,select,textarea').forEach(el=>el.disabled=true);
+    }catch(error){status.textContent=error.message||'Не удалось отправить заявку. Свяжитесь с нами по телефону.';submit.disabled=false}
+  });
+})();
+</script></body>
 </html>
